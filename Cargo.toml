@@ -9,7 +9,7 @@ keywords = ["audio"]
 categories = ["multimedia::audio"]
 
 [dependencies]
-approx = "0.5.1"
+approx = "0.7.2"
 atomic_float = "1.0.0"
 crossbeam = "0.8.2"
 fixed = "1.11.0"
